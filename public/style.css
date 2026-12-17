@@ -14,6 +14,8 @@ section{padding:4.5rem 6vw}.sage{background:var(--sage)}
 .btn,.cal button,input{font:inherit;border-radius:8px}
 .btn{display:inline-block;background:var(--plum);color:#fff;border:0;padding:.7rem 1.4rem;text-decoration:none;cursor:pointer}
 .trust{background:var(--butter);display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem 3rem;padding:1rem;font-weight:600}
+.trust span{white-space:nowrap}
+.trust span::before{content:"✓";display:inline-block;margin-right:.45rem;color:var(--pine);font-weight:700}
 .price{font:clamp(3rem,8vw,5rem)/1 "Young Serif",serif;color:var(--plum)}
 blockquote{margin:0;font-family:"Young Serif",serif;border-top:3px solid var(--plum);padding-top:1rem}
 blockquote footer{font:1rem Figtree,sans-serif;margin-top:.8rem}
@@ -36,7 +38,6 @@ footer.site .footer-logo{width:120px;height:auto;margin:0 auto .5rem}
 }
 @media(max-width:600px){
   .trust{flex-direction:column;align-items:center;gap:.3rem}
-  .trust span{white-space:nowrap}
 }
 @media(max-width:360px){
   nav{gap:.35rem .35rem;padding:.85rem .75rem}

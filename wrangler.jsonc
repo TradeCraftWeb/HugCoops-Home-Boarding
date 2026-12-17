@@ -3,6 +3,6 @@
   "main": "src/worker.js",
   "compatibility_date": "2026-12-01",
   "assets": { "directory": "./public" },
-  "kv_namespaces": [{ "binding": "CALENDAR", "id": "PASTE_YOUR_KV_ID_HERE" }],
+  "kv_namespaces": [{ "binding": "CALENDAR", "id": "c4ad78d13f79425c9b6d77a5aaa0f4c7" }],
   "ratelimits": [{ "name": "LIMITER", "namespace_id": "1001", "simple": { "limit": 10, "period": 60 } }]
 }

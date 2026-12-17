@@ -1,0 +1,26 @@
+<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Admin | HugCoops</title><link rel="stylesheet" href="/style.css"></head><body>
+<nav><a href="/">HugCoops Home Boarding</a></nav>
+<section class="sage" style="min-height:90vh;text-align:center"><h2>Update availability</h2>
+<form id="login"><input type="password" id="pw" placeholder="Password" aria-label="Password" required> <button class="btn">Log in</button></form>
+<div id="editor" hidden><p>Tap a date to switch it between available and booked, then save.</p><div class="cal" id="cal"></div><p><button class="btn" id="save">Save changes</button></p></div>
+<p id="msg" role="status"></p></section>
+<script src="/calendar.js"></script><script>
+let password, booked;
+async function api(path, method="GET", body) {
+  const r = await fetch(path,{method,headers:{"x-password":encodeURIComponent(password)},body});
+  const d = await r.json(); if(!r.ok) throw Error(d.error); return d;
+}
+login.onsubmit = async e => {
+  e.preventDefault(); password = pw.value;
+  try {
+    await api("/api/login","POST");
+    booked = new Set((await api("/api/calendar")).booked);
+    login.hidden = true; editor.hidden = false; msg.textContent = "";
+    makeCalendar(cal, booked, d => { booked.has(d) ? booked.delete(d) : booked.add(d); msg.textContent = "Unsaved changes"; });
+  } catch(err) { msg.textContent = err.message; }
+};
+save.onclick = async () => {
+  try { await api("/api/calendar","PUT",JSON.stringify({booked:[...booked]})); msg.textContent = "Changes saved"; }
+  catch(err) { msg.textContent = "Not saved. " + err.message; }
+};
+</script></body></html>

@@ -1,4 +1,4 @@
-<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>HugCoops Home Boarding | Dog boarding in Stickford</title><link rel="stylesheet" href="/style.css"></head><body>
+<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>HugCoops Home Boarding | Dog boarding in Stickford</title><link rel="stylesheet" href="style.css"></head><body>
 <nav><a href="#top">HugCoops Home Boarding</a><a href="#about">About</a><a href="#availability">Availability</a><a href="#location">Find us</a><a href="#contact">Contact</a></nav>
 <main id="top">
 <section class="sage"><div class="two">
@@ -24,6 +24,6 @@
 <iframe title="Map showing HugCoops" loading="lazy" src="https://www.google.com/maps?q=53.118728,0.027247&z=15&output=embed"></iframe></div></section>
 <section id="contact" class="sage" style="text-align:center"><h2>Say hello</h2><p>Tell us about your dog and the dates you have in mind.</p><p><a href="mailto:hello@example.com">hello@example.com</a><br><a href="tel:+441632960123">01632 960123</a></p></section>
 </main><footer class="site">HugCoops Home Boarding, Stickford. <a style="color:#f2cf7a" href="/admin">Admin</a></footer>
-<script src="/calendar.js"></script><script>
+<script src="calendar.js"></script><script>
 fetch("/api/calendar").then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>makeCalendar(cal,new Set(d.booked))).catch(()=>cal.textContent="The calendar couldn’t load. Please contact us for dates.");
 </script></body></html>

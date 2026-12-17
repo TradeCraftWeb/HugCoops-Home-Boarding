@@ -5,11 +5,12 @@ body{margin:0;background:var(--linen);color:var(--pine);font:1.075rem/1.7 Figtre
 h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.15;margin:0 0 .6em}
 h1{font-size:clamp(2.6rem,6vw,4.6rem)}h2{font-size:2.2rem}
 a{color:var(--plum)}img,iframe{max-width:100%;display:block}
-nav{display:flex;flex-wrap:wrap;gap:1.2rem;padding:1rem 6vw;background:var(--pine)}
+nav{display:flex;align-items:center;flex-wrap:wrap;gap:1.2rem;padding:1rem 6vw;background:var(--pine)}
 nav a{color:var(--linen);text-decoration:none}nav a:first-child{margin-right:auto;font-family:"Young Serif",serif}
 nav .brand-logo{width:140px;height:auto}
 section{padding:4.5rem 6vw}.sage{background:var(--sage)}
 .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:3rem;align-items:center;max-width:1100px;margin:auto}
+.testimonials h2{margin-bottom:2rem}.testimonials .two{align-items:start}
 .window{border:12px solid var(--linen);outline:2px solid var(--pine);border-radius:999px 999px 8px 8px;width:100%;aspect-ratio:4/5;object-fit:cover}
 .btn,.cal button,input{font:inherit;border-radius:8px}
 .btn{display:inline-block;background:var(--plum);color:#fff;border:0;padding:.7rem 1.4rem;text-decoration:none;cursor:pointer}

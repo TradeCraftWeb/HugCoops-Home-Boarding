@@ -13,7 +13,7 @@ Visit `/admin`, log in, tap dates, press **Save changes**. Changes can take a mi
 
 ## Before going live
 - Replace the example email and phone number in `public/index.html`.
-- Replace the example testimonials with real ones (publishing invented reviews is unlawful in the UK), then remove the "Example testimonials" line.
+- Replace the example testimonials with real ones (publishing invented reviews is unlawful in the UK).
 - Add your photo as `public/hero.jpg` (portrait works best).
 - Consider adding your licence number and issuing council beside the licence badge.
 - Run `npx wrangler deploy` again after any edit.
